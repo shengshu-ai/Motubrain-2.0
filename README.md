@@ -19,7 +19,7 @@
 
 ## Overview
 
-Motubrain 2.0 is a **20-billion-parameter world–action model (WAM)** for language-guided robot manipulation.
+Motubrain 2.0 is a family of world–action models (WAMs) for language-guided robot manipulation. The **20B** model is described in the technical report. [**Nano-Base (8.33B)**](#nano-base-8b) is a smaller model with a native deployment profile for Astribot S1.
 
 - **Architecture.** The model jointly predicts future camera views and robot actions. Action tokens attend to video, language, and selected geometry features. The video–language stream evolves independently of the action tokens, and the robot can act without decoding the predicted frames.
 - **Data scale.** Roughly **500,000 hours of embodied data** bring together first-person human video, handheld gripper demonstrations, and robot teleoperation. The report separately estimates **2 million hours** of base-model training data, including internet video.
@@ -213,6 +213,14 @@ A **Vidu** video generator supplies the visual and language features. A new acti
 | 20B parameters | 24 layers. Actions attend to video and language in layers 7–24. | 55 coordinates shared across embodiments, masked to each robot’s valid controls |
 
 **Entangle conditions actions on a reference video.** At deployment, this WAM variant takes a human demonstration and the robot’s current observations. It places the reference and robot frames in temporal order, predicts future robot views and an action chunk, then replans after executing a prefix of the chunk.
+
+### Nano-Base (8B)
+
+**Motubrain2.0-Nano-Base** uses a 26-layer transformer with 8.33B parameters. On Astribot S1, it takes a task instruction, head and wrist camera views, robot state, and head-camera calibration. In 30 Euler denoising steps it jointly predicts future video latents and 24 robot waypoints. Each waypoint contains 25 controller values for the torso, head, hands and grippers.
+
+The native backend loads BF16 weights (16.68 GB) by default. Use `--mxfp8` to load the smaller MXFP8 weights (10.34 GB). These sizes cover the policy weights. The vision and text encoders load separately.
+
+[Astribot S1 deployment guide](docs/Nano/astribot-s1.md) · [Hugging Face](https://huggingface.co/GensPI/Motubrain2.0-Nano-Base) · [ModelScope](https://modelscope.cn/models/GensPI/Motubrain2.0-Nano-Base)
 
 ### Data
 
