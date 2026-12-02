@@ -333,7 +333,7 @@ RoboCasa365 and RoboDojo report means over three evaluation seeds.
 
 ## Citation
 
-If you use Motubrain 2.0 in your research, please cite the technical report. To cite the inference software, use the second entry. Both citations are available in [CITATION.cff](CITATION.cff).
+If you use Motubrain 2.0 in your research, please cite the [technical report](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf).
 
 ```bibtex
 @techreport{motubrain2026wam,
@@ -342,14 +342,6 @@ If you use Motubrain 2.0 in your research, please cite the technical report. To 
   institution = {Shengshu Technology},
   year        = {2026},
   url         = {https://www.motubrain.com/assets/motubrain-2-tech-report.pdf}
-}
-
-@software{motubrain2026inference,
-  title   = {Motubrain 2.0 Inference},
-  author  = {{Motubrain Team}},
-  version = {0.1.0},
-  year    = {2026},
-  url     = {https://github.com/shengshu-ai/Motubrain-2.0}
 }
 ```
 
