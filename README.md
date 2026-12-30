@@ -339,15 +339,28 @@ RoboCasa365 and RoboDojo report means over three evaluation seeds.
 
 ## Citation
 
-If you use Motubrain 2.0 in your research, please cite the [technical report](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf).
+If you use Motubrain 2.0 in your research, please cite:
 
 ```bibtex
-@techreport{motubrain2026wam,
-  title       = {Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data},
-  author      = {{Motubrain Team}},
-  institution = {Shengshu Technology},
-  year        = {2026},
-  url         = {https://www.motubrain.com/assets/motubrain-2-tech-report.pdf}
+@article{202612.3355,
+        doi = {10.20944/preprints202612.3355.v1},
+        url = {https://doi.org/10.20944/preprints202612.3355.v1},
+        year = 2026,
+        month = {December},
+        publisher = {Preprints},
+        author = {Motubrain Team and Chendong Xiang and Chengwen Zhang and Chenyu Wu and Fan Bao and Gang Yue and Haitian Liu and Hengkai Tan and Jiabao Liu and Jian Wang and Jiangfeng Liu and Jinhui Wan and Jintao Zhang and Kai Jiang and Kai Ma and Mengchen Cai and Ran Li and Rongxu Cui and Ruowen Zhao and Shaoxuan Li and Shiying Li and Shuaipeng Hou and Shuhe Huang and Wangtian Shen and Xiao Liu and Xiaolong Liu and Yiming Fan and Yuchen Liu and Zeyuan Wang and Zhanqiang Zhang and Zihao Sun and Jun Zhu},
+        title = {Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data},
+        journal = {Preprints}
+}
+
+@misc{motubrainteam2026motubrainadvancedworldaction,
+      title={Motubrain: An Advanced World Action Model for Robot Control},
+      author={Motubrain Team and Chendong Xiang and Fan Bao and Haitian Liu and Hengkai Tan and Hongzhe Bi and James Li and Jiabao Liu and Jingrui Pang and Kiro Jing and Louis Liu and Mengchen Cai and Rongxu Cui and Ruowen Zhao and Runqing Wang and Shuhe Huang and Yao Feng and Yinze Rong and Zeyuan Wang and Jun Zhu},
+      year={2026},
+      eprint={2604.27792},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2604.27792},
 }
 ```
 
