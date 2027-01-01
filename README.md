@@ -318,6 +318,14 @@ The chart reports 87.29% on RoboTwin 2.0 and averages four RoboDojo groups (40.9
 
 RoboCasa365 and RoboDojo report means over three evaluation seeds.
 
+#### Which RoboCasa365 result should I cite?
+
+[![Motubrain 2.0 public RoboCasa365 submission, 62.1% over 50 tasks](https://img.shields.io/badge/RoboCasa365%20submission-62.1%25-315F93)](https://physicalysis.com/rankings/manipulation/kitchens?maker=shengshu#chart "View the results on Physicalysis")
+
+Use **64.7%** for the [three-seed WAM evaluation](docs/benchmarks/evaluation.md#robocasa365) above. For a leaderboard comparison, use **62.1%** from the [November 10 submission](https://github.com/robocasa-benchmark/leaderboard/blob/main/submissions_md/motubrain2_2026_11_10.md).
+
+The submission reports 83.5% on 18 atomic tasks, 64.8% on 16 seen composite tasks and 35.2% on 16 unseen composite tasks. Weighting each task equally gives `(18 × 83.5 + 16 × 64.8 + 16 × 35.2) / 50 = 62.06%`, which rounds to 62.1%.
+
 ### Agentic control and RSI results
 
 **Agentic control.** Each tabletop task had eight matched trials per setting. Four of the six tasks used commands covered by WAM training.
